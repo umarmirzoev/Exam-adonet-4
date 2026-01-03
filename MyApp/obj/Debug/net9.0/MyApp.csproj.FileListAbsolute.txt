@@ -1,0 +1,5 @@
+C:\Users\HP\Desktop\Exam4\MyApp\obj\Debug\net9.0\MyApp.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Exam4\MyApp\obj\Debug\net9.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Exam4\MyApp\obj\Debug\net9.0\MyApp.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Exam4\MyApp\obj\Debug\net9.0\MyApp.AssemblyInfo.cs
+C:\Users\HP\Desktop\Exam4\MyApp\obj\Debug\net9.0\MyApp.csproj.CoreCompileInputs.cache
